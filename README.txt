@@ -47,3 +47,8 @@ Kalit (sirius.keystore) o'zgarmagani uchun yangilanish eski ustiga xatosiz o'rna
 - Yangi versiya chiqsa, ilova to'xtaydi va "Обязательное обновление" oynasi chiqadi:
   "Скачать и установить" (ilova ichida yuklab, o'rnatuvchini ochadi) va "Открыть в Telegram".
 - Birinchi 1.3 ni qo'lda o'rnating. Keyingi versiyalar (1.4, ...) ilova ichidan o'rnatiladi.
+
+=== 7) 1.7 YANGILIKLARI ===
+- APK endi release rejimida yig'iladi (o'sha sirius.keystore bilan imzolanadi).
+- MT5: SiriusSync.mq5 ni qayta kompilyatsiya qiling. Brokeringiz yozgi vaqtga o'tsa, BrokerDST ni tanlang (1=Yevropa, 2=AQSh).
+- Zaxira nusxa skrinshot va videolarni ham saqlaydi. Yorug' mavzu qo'shildi.
